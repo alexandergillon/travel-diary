@@ -1,2 +1,5 @@
 vue/dist
 vue/node_modules
+vue/.wrangler
+vue/.dev.vars*
+!/vue/.dev.vars.example
