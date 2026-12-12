@@ -3,3 +3,8 @@ vue/node_modules
 vue/.wrangler
 vue/.dev.vars*
 !/vue/.dev.vars.example
+
+auth/node_modules
+auth/.wrangler
+auth/.dev.vars*
+!/auth/.dev.vars.example

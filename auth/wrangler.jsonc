@@ -1,0 +1,21 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "travel-diary-auth",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-08",
+  "observability": {
+    "enabled": true
+  },
+  "routes": [
+		{
+			"pattern": "travel-diary-auth.alexandergillon.com",
+			"custom_domain": true,
+		},
+	],
+  "workers_dev": false,
+  "secrets": {
+    "required": [
+      "CLOUDFLARE_API_TOKEN"
+    ]
+  }
+}

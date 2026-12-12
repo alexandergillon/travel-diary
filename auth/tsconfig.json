@@ -1,0 +1,23 @@
+{
+  "include": ["worker-configuration.d.ts", "src/**/*.ts"],
+  "compilerOptions": {
+    "target": "esnext",
+    "module": "esnext",
+    "moduleResolution": "bundler",
+
+    "strict": true,
+    "noEmit": true,
+    "isolatedModules": true,
+    "forceConsistentCasingInFileNames": true,
+
+    "lib": [
+      "ES2024"
+    ],
+
+    "types": [
+			"./worker-configuration.d.ts",
+			"node"
+		]
+
+  }
+}

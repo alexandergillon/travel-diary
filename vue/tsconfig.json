@@ -4,13 +4,16 @@
     "target": "esnext",
     "module": "esnext",
     "moduleResolution": "bundler",
+
     "strict": true,
+    "isolatedModules": true,
+    "forceConsistentCasingInFileNames": true,
 
     "rootDir": "./src",
     "outDir": "./dist",
 
     "lib": [
-      "ES2020",
+      "ES2024",
       "DOM",
       "DOM.Iterable"
     ],
