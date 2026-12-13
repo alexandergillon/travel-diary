@@ -20,11 +20,27 @@ export default defineConfig([
           fixStyle: "inline-type-imports",
         },
       ],
-      "semi": ["error", "always"],
+      "no-unused-vars": "off",
+      "@typescript-eslint/no-unused-vars": [
+        "error",
+        {
+          argsIgnorePattern: "^_",
+          varsIgnorePattern: "^_",
+          caughtErrorsIgnorePattern: "^_",
+        },
+      ],
+      "semi": ["error", "never"],
       "quotes": ["error", "double"],
       "no-trailing-spaces": ["error"],
       "eol-last": ["error", "always"],
       "comma-dangle": ["error", "always-multiline"],
+    },
+  },
+
+  {
+    files: ["**/*.ts"],
+    rules: {
+      "no-undef": "off", // tsc handles this
     },
   },
 
