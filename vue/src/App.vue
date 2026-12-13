@@ -8,9 +8,9 @@
 </template>
 
 <script setup lang="ts">
-import { onMounted } from "vue";
-import { Map } from "maplibre-gl";
-import { MAP_DIV_ID } from "@/utils/constants";
+import { onMounted } from "vue"
+import { Map } from "maplibre-gl"
+import { MAP_DIV_ID } from "@/utils/constants"
 
 onMounted(() => {
   const map = new Map({
@@ -18,10 +18,10 @@ onMounted(() => {
     style: "https://tiles.openfreemap.org/styles/liberty",
     center: [0, 0], // [lng, lat]
     zoom: 1,
-  });
+  })
 
   map.on("style.load", () => {
-    map.setProjection({ type: "globe" });
-  });
-});
+    map.setProjection({ type: "globe" })
+  })
+})
 </script>

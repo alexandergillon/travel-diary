@@ -12,7 +12,9 @@
     "dev": "npm run build && wrangler dev",
     "build": "vite build --emptyOutDir",
     "typecheck": "vue-tsc --noEmit",
-    "deploy": "npm run build && wrangler deploy"
+    "deploy": "npm run build && wrangler deploy",
+    "typegen": "wrangler types",
+    "upload-secrets": "wrangler secret bulk .dev.vars"
   },
   "dependencies": {
     "@vueuse/core": "^15.1.0",

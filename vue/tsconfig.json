@@ -1,10 +1,11 @@
 {
-  "include": ["vue-vite.d.ts", "src/**/*.vue", "src/**/*.ts"],
+  "include": ["vue-vite.d.ts", "worker-configuration.d.ts", "src/**/*.vue", "src/**/*.ts"],
   "compilerOptions": {
     "target": "esnext",
     "module": "esnext",
     "moduleResolution": "bundler",
     "strict": true,
+    "skipLibCheck": true,
 
     "rootDir": "./src",
     "outDir": "./dist",
