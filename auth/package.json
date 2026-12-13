@@ -5,14 +5,17 @@
   "scripts": {
     "deploy": "wrangler deploy",
     "dev": "wrangler dev",
-    "cf-typegen": "wrangler types",
+    "typegen": "wrangler types --strict-vars=false",
     "upload-secret": "wrangler secret put CLOUDFLARE_API_TOKEN"
   },
   "devDependencies": {
     "@cloudflare/vitest-plugin": "^1.4.3",
     "@types/node": "^26.6.12",
-    "typescript": "^5.5.2",
+    "typescript": "^6.0.3",
     "vitest": "~5.0.3",
     "wrangler": "^4.173.1"
+  },
+  "dependencies": {
+    "cloudflare": "^7.5.0"
   }
 }

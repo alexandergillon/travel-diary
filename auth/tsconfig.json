@@ -11,7 +11,7 @@
     "forceConsistentCasingInFileNames": true,
 
     "lib": [
-      "ES2024"
+      "ESNext"
     ],
 
     "types": [

@@ -1,7 +1,7 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "travel-diary-auth",
-  "main": "src/index.ts",
+  "main": "src/main.ts",
   "compatibility_date": "2026-12-08",
   "observability": {
     "enabled": true
@@ -13,6 +13,10 @@
 		},
 	],
   "workers_dev": false,
+  "vars": {
+    "CLOUDFLARE_ACCOUNT_ID": "aaeeb704a963e9afae3ee15e7d6fd2e5",
+    "IS_SANDBOX": "false"
+  },
   "secrets": {
     "required": [
       "CLOUDFLARE_API_TOKEN"
